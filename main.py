@@ -88,6 +88,7 @@ async def serve_favicon_ico():
 
 
 @app.get("/favicon.png")
+@app.get("/icon_64x64.png")
 async def serve_favicon_png():
     png_file = BASE_DIR / "icon_64x64.png"
     if png_file.exists():
